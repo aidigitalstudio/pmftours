@@ -360,7 +360,7 @@ img {
   margin: 0 !important;
 }
 
-.section:nth-child(even):not(.how-it-works) {
+.section:nth-child(even):not(.how-it-works):not(.final-cta) {
   background: var(--gris-claro);
 }
 
@@ -1004,7 +1004,7 @@ img {
 /* ============================================
    FINAL CTA
    ============================================ */
-.final-cta {
+.section.final-cta {
   background: linear-gradient(135deg, var(--pmf-rojo), #8a0006);
   color: #fff;
   text-align: center;
