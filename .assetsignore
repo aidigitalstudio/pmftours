@@ -1,0 +1,18 @@
+# Archivos internos y de desarrollo
+estructura.txt
+probe-trans.js
+GOOGLE_ANALYTICS_SETUP.md
+README.md
+
+# Dependencias y configuración
+package.json
+package-lock.json
+bun.lock
+node_modules/
+
+# Git y configuración del editor / linters
+.git/
+.gitignore
+.vscode/
+.markdownlint.json
+.prettierrc
