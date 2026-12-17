@@ -19,15 +19,34 @@ function getCurrentLanguage() {
   return localStorage.getItem('preferredLanguage') || 'es';
 }
 
-function buildTestimonialHTML(testimonio) {
-  const nombre = testimonio.name || 'Viajero Anónimo';
-  const pais = testimonio.country || '🌍 Internacional';
-  const fecha = testimonio.date || new Date().toLocaleDateString();
-  const estrellas = parseInt(testimonio.stars) || 5;
-  const imagen = testimonio.imagen || './image/testimonios/default.jpg';
-  const review = testimonio.review || '';
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
 
-  const estrellasHTML = '⭐'.repeat(Math.min(estrellas, 5));
+function sanitizeImageUrl(url) {
+  if (typeof url !== 'string') return './image/testimonios/default.jpg';
+  const trimmed = url.trim();
+  if (trimmed.startsWith('https://') || trimmed.startsWith('./')) {
+    return escapeHtml(trimmed);
+  }
+  return './image/testimonios/default.jpg';
+}
+
+function buildTestimonialHTML(testimonio) {
+  const nombre = escapeHtml(testimonio.name || 'Viajero Anónimo');
+  const pais = escapeHtml(testimonio.country || 'Internacional');
+  const fecha = escapeHtml(testimonio.date || new Date().toLocaleDateString());
+  const estrellas = Math.min(Math.max(parseInt(testimonio.stars) || 5, 1), 5);
+  const imagen = sanitizeImageUrl(testimonio.imagen);
+  const review = escapeHtml(testimonio.review || '');
+  const initial = escapeHtml((testimonio.name || 'V').trim().charAt(0).toUpperCase() || 'V');
+
+  const estrellasHTML = '⭐'.repeat(estrellas);
 
   return `
     <div class="testimonial-item">
@@ -45,7 +64,7 @@ function buildTestimonialHTML(testimonio) {
                height="40"
                loading="lazy"
                style="border-radius: 50%; width: 100%; height: 100%; object-fit: cover;"
-               onerror="this.parentElement.textContent='${nombre.split(' ')[0][0]}'">
+               onerror="this.parentElement.textContent='${initial}'">
         </div>
         <div class="author-info">
           <strong>${nombre}</strong>
@@ -93,7 +112,7 @@ export function loadTestimonials() {
           id: doc.id,
           ...doc.data()
         }))
-        .filter(t => t.featured !== true);
+        .filter(t => t.featured !== true && t.approved !== false);
 
       container.innerHTML = testimonials
         .map(testimonio => buildTestimonialHTML(testimonio))
@@ -175,6 +194,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // ✅ ÚNICO SUBMIT LISTENER - SIN DUPLICACIÓN
   reviewForm.addEventListener('submit', async (e) => {
     e.preventDefault();
+
+    // Honeypot antispam: si un bot llena este campo oculto, ignorar envío
+    const honeypot = document.getElementById('reviewWebsite');
+    if (honeypot && honeypot.value.trim() !== '') {
+      reviewForm.style.display = 'none';
+      successMessage.style.display = 'block';
+      setTimeout(() => closeModal(), 1500);
+      return;
+    }
 
     submitBtn.disabled = true;
     submitBtn.innerHTML = '<i class="bx bx-loader-circle"></i> Enviando...';

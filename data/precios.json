@@ -31,8 +31,8 @@
         ]
       },
       "whatsappUrl": {
-        "es": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20🌆%0A%0AQuiero%20reservar%20el%20*Welcome%20City%20Tour*%0A%0A📅%20Fecha:%20[tu%20fecha]%0A👥%20Personas:%20[cuántos]%0A%0A¿Está%20disponible?",
-        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%20🌆%0A%0AI%20want%20to%20book%20the%20*Welcome%20City%20Tour*%0A%0A📅%20Date:%20[your%20date]%0A👥%20People:%20[how%20many]%0A%0AIs%20it%20available?"
+        "es": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0AQuiero%20reservar%20el%20*Welcome%20City%20Tour*%0A%0AFecha%3A%20%5Btu%20fecha%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%5D%0A%0A%C2%BFEst%C3%A1%20disponible%3F",
+        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AI%20want%20to%20book%20the%20*Welcome%20City%20Tour*%0A%0ADate%3A%20%5Byour%20date%5D%0APeople%3A%20%5Bhow%20many%5D%0A%0AIs%20it%20available%3F"
       }
     },
     {
@@ -64,8 +64,8 @@
         ]
       },
       "whatsappUrl": {
-        "es": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20🏖️%0A%0AQuiero%20el%20*Beach%20Day%20Escape*%0A%0A📅%20Fecha:%20[tu%20fecha]%0A👥%20Personas:%20[cuántos]%0A🏝️%20Playa:%20[Pacífico%20/%20Atlántico]%0A🔄%20Servicio:%20[Solo%20ida%20/%20Ida%20y%20vuelta]%0A%0A¿Disponible?",
-        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%20🏖️%0A%0AI%20want%20the%20*Beach%20Day%20Escape*%0A%0A📅%20Date:%20[your%20date]%0A👥%20People:%20[how%20many]%0A🏝️%20Beach:%20[Pacific%20/%20Atlantic]%0A🔄%20Service:%20[One-way%20/%20Round-trip]%0A%0AAvailable?"
+        "es": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0AQuiero%20el%20*Beach%20Day%20Escape*%0A%0AFecha%3A%20%5Btu%20fecha%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%5D%0APlaya%3A%20%5BPac%C3%ADfico%20%2F%20Atl%C3%A1ntico%5D%0AServicio%3A%20%5BSolo%20ida%20%2F%20Ida%20y%20vuelta%5D%0A%0A%C2%BFDisponible%3F",
+        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AI%20want%20the%20*Beach%20Day%20Escape*%0A%0ADate%3A%20%5Byour%20date%5D%0APeople%3A%20%5Bhow%20many%5D%0ABeach%3A%20%5BPacific%20%2F%20Atlantic%5D%0AService%3A%20%5BOne-way%20%2F%20Round-trip%5D%0A%0AAvailable%3F"
       }
     },
     {
@@ -99,8 +99,8 @@
         ]
       },
       "whatsappUrl": {
-        "es": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20🛕%0A%0AQuiero%20el%20*Cultural%20%26%20History%20Tour*%0A%0A📅%20Fecha:%20[tu%20fecha]%0A👥%20Personas:%20[cuántos]%0A%0A¿Qué%20incluye%20exactamente?",
-        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%20🛕%0A%0AI%20want%20the%20*Cultural%20%26%20History%20Tour*%0A%0A📅%20Date:%20[your%20date]%0A👥%20People:%20[how%20many]%0A%0AWhat%20exactly%20does%20it%20include?"
+        "es": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0AQuiero%20el%20*Cultural%20%26%20History%20Tour*%0A%0AFecha%3A%20%5Btu%20fecha%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%5D%0A%0A%C2%BFQu%C3%A9%20incluye%20exactamente%3F",
+        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AI%20want%20the%20*Cultural%20%26%20History%20Tour*%0A%0ADate%3A%20%5Byour%20date%5D%0APeople%3A%20%5Bhow%20many%5D%0A%0AWhat%20exactly%20does%20it%20include%3F"
       }
     },
     {
@@ -132,8 +132,8 @@
         ]
       },
       "whatsappUrl": {
-        "es": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20✈️%0A%0ANecesito%20*traslado%20aeropuerto*%0A%0A📅%20Fecha:%20[día%20y%20hora]%0A✈️%20Vuelo:%20[número%20de%20vuelo]%0A🏨%20Destino:%20[Ciudad%20Panamá%20/%20Coronado%20/%20San%20Carlos%20/%20El%20Valle]%0A👥%20Personas:%20[cuántos]%0A%0A¿Cuál%20es%20el%20precio%20exacto?",
-        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%20✈️%0A%0AI%20need%20*airport%20transfer*%0A%0A📅%20Date:%20[day%20and%20time]%0A✈️%20Flight:%20[flight%20number]%0A🏨%20Destination:%20[Panama%20City%20/%20Coronado%20/%20San%20Carlos%20/%20El%20Valle]%0A👥%20People:%20[how%20many]%0A%0AWhat's%20the%20exact%20price?"
+        "es": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0ANecesito%20*traslado%20aeropuerto*%0A%0AFecha%3A%20%5Bd%C3%ADa%20y%20hora%5D%0AVuelo%3A%20%5Bn%C3%BAmero%20de%20vuelo%5D%0ADestino%3A%20%5BCiudad%20Panam%C3%A1%20%2F%20Coronado%20%2F%20San%20Carlos%20%2F%20El%20Valle%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%5D%0A%0A%C2%BFCu%C3%A1l%20es%20el%20precio%20exacto%3F",
+        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AI%20need%20*airport%20transfer*%0A%0ADate%3A%20%5Bday%20and%20time%5D%0AFlight%3A%20%5Bflight%20number%5D%0ADestination%3A%20%5BPanama%20City%20%2F%20Coronado%20%2F%20San%20Carlos%20%2F%20El%20Valle%5D%0APeople%3A%20%5Bhow%20many%5D%0A%0AWhat's%20the%20exact%20price%3F"
       }
     },
     {
@@ -167,8 +167,8 @@
         ]
       },
       "whatsappUrl": {
-        "es": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20🏔️%0A%0AQuiero%20el%20*Tour%20Interior*%0A%0A📅%20Fecha:%20[tu%20fecha]%0A👥%20Personas:%20[cuántos]%0A🎯%20Destino:%20[El%20Valle%20/%20Las%20Tablas%20/%20Chitré%20/%20Boquete%20/%20Otro]%0A%0A¿Disponible?",
-        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%20🏔️%0A%0AI%20want%20the%20*Interior%20Tour*%0A%0A📅%20Date:%20[your%20date]%0A👥%20People:%20[how%20many]%0A🎯%20Destination:%20[El%20Valle%20/%20Las%20Tablas%20/%20Chitré%20/%20Boquete%20/%20Other]%0A%0AAvailable?"
+        "es": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0AQuiero%20el%20*Tour%20Interior*%0A%0AFecha%3A%20%5Btu%20fecha%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%5D%0ADestino%3A%20%5BEl%20Valle%20%2F%20Las%20Tablas%20%2F%20Chitr%C3%A9%20%2F%20Boquete%20%2F%20Otro%5D%0A%0A%C2%BFDisponible%3F",
+        "en": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AI%20want%20the%20*Interior%20Tour*%0A%0ADate%3A%20%5Byour%20date%5D%0APeople%3A%20%5Bhow%20many%5D%0ADestination%3A%20%5BEl%20Valle%20%2F%20Las%20Tablas%20%2F%20Chitr%C3%A9%20%2F%20Boquete%20%2F%20Other%5D%0A%0AAvailable%3F"
       }
     }
   ],
@@ -188,20 +188,20 @@
   },
   "whatsapp_mensajes": {
     "es": {
-      "hero_reservar": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20👋%0A%0AQuiero%20reservar%20un%20tour.%0A%0A📅%20Fecha:%20[escribe%20tu%20fecha]%0A👥%20Personas:%20[cuántos%20son]%0A%0A¿Qué%20tours%20tienes%20disponibles?",
-      "footer_contacto": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20👋%0A%0AQuiero%20información%20sobre%20PMF%20Tours.%0A%0A¿Me%20ayudas?",
-      "about_contactar": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20👋%0A%0AQuiero%20conocer%20más%20sobre%20PMF%20Tours.%0A%0A¿Me%20cuentas%20sobre%20tus%20servicios?",
-      "custom_tour": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20🎯%0A%0AQuiero%20un%20*tour%20personalizado*%0A%0A📅%20Fecha:%20[tu%20fecha]%0A👥%20Personas:%20[cuántos]%0A💡%20Intereses:%20[qué%20te%20gustaría%20ver/hacer]%0A%0A¿Me%20ayudas%20a%20diseñarlo?",
-      "cta_final": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20✈️%0A%0A¡Listo%20para%20reservar!%0A%0A📅%20Fecha:%20[escribe%20fecha]%0A👥%20Personas:%20[cuántos]%0A🎯%20Tour:%20[cual%20te%20interesa]%0A%0A¿Confirmas%20disponibilidad?",
-      "review_whatsapp": "https://wa.me/50765347412?text=¡Hola%20Pierre!%20⭐%0A%0AQuiero%20dejar%20mi%20reseña%20sobre%20el%20tour%20con%20PMF%20Tours.%0A%0A¿Me%20ayudas?"
+      "hero_reservar": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0AQuiero%20reservar%20un%20tour.%0A%0AFecha%3A%20%5Bescribe%20tu%20fecha%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%20son%5D%0A%0A%C2%BFQu%C3%A9%20tours%20tienes%20disponibles%3F",
+      "footer_contacto": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%20Quiero%20informaci%C3%B3n%20sobre%20PMF%20Tours.%20%C2%BFMe%20ayudas%3F",
+      "about_contactar": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%20Quiero%20conocer%20m%C3%A1s%20sobre%20PMF%20Tours.%20%C2%BFMe%20cuentas%20sobre%20tus%20servicios%3F",
+      "custom_tour": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0AQuiero%20un%20*tour%20personalizado*%0A%0AFecha%3A%20%5Btu%20fecha%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%5D%0AIntereses%3A%20%5Bqu%C3%A9%20te%20gustar%C3%ADa%20ver%2Fhacer%5D%0A%0A%C2%BFMe%20ayudas%20a%20dise%C3%B1arlo%3F",
+      "cta_final": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%0A%0A%C2%A1Listo%20para%20reservar!%0A%0AFecha%3A%20%5Bescribe%20fecha%5D%0APersonas%3A%20%5Bcu%C3%A1ntos%5D%0ATour%3A%20%5Bcu%C3%A1l%20te%20interesa%5D%0A%0A%C2%BFConfirmas%20disponibilidad%3F",
+      "review_whatsapp": "https://wa.me/50765347412?text=%C2%A1Hola%20Pierre!%20Quiero%20dejar%20mi%20rese%C3%B1a%20sobre%20el%20tour%20con%20PMF%20Tours.%20%C2%BFMe%20ayudas%3F"
     },
     "en": {
-      "hero_reservar": "https://wa.me/50765347412?text=Hi%20Pierre!%20👋%0A%0AI%20want%20to%20book%20a%20tour.%0A%0A📅%20Date:%20[write%20date]%0A👥%20People:%20[how%20many]%0A%0AWhat%20tours%20available?",
-      "footer_contacto": "https://wa.me/50765347412?text=Hi%20Pierre!%20👋%0A%0AI%20want%20info%20about%20PMF%20Tours.%0A%0ACan%20you%20help?",
-      "about_contactar": "https://wa.me/50765347412?text=Hi%20Pierre!%20👋%0A%0AI%20want%20to%20know%20more%20about%20PMF%20Tours.%0A%0ACan%20you%20tell%20me%20about%20your%20services?",
-      "custom_tour": "https://wa.me/50765347412?text=Hi%20Pierre!%20🎯%0A%0AI%20want%20a%20*custom%20tour*%0A%0A📅%20Date:%20[your%20date]%0A👥%20People:%20[how%20many]%0A💡%20Interests:%20[what%20you'd%20like]%0A%0ACan%20you%20help%20design%20it?",
-      "cta_final": "https://wa.me/50765347412?text=Hi%20Pierre!%20✈️%0A%0AReady%20to%20book!%0A%0A📅%20Date:%20[write%20date]%0A👥%20People:%20[how%20many]%0A🎯%20Tour:%20[which%20one]%0A%0AConfirm%20availability?",
-      "review_whatsapp": "https://wa.me/50765347412?text=Hi%20Pierre!%20⭐%0A%0AI%20want%20to%20leave%20my%20review%20about%20the%20tour%20with%20PMF%20Tours.%0A%0ACan%20you%20help?"
+      "hero_reservar": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AI%20want%20to%20book%20a%20tour.%0A%0ADate%3A%20%5Bwrite%20date%5D%0APeople%3A%20%5Bhow%20many%5D%0A%0AWhat%20tours%20are%20available%3F",
+      "footer_contacto": "https://wa.me/50765347412?text=Hi%20Pierre!%20I%20want%20info%20about%20PMF%20Tours.%20Can%20you%20help%3F",
+      "about_contactar": "https://wa.me/50765347412?text=Hi%20Pierre!%20I%20want%20to%20know%20more%20about%20PMF%20Tours.%20Can%20you%20tell%20me%20about%20your%20services%3F",
+      "custom_tour": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AI%20want%20a%20*custom%20tour*%0A%0ADate%3A%20%5Byour%20date%5D%0APeople%3A%20%5Bhow%20many%5D%0AInterests%3A%20%5Bwhat%20you%27d%20like%5D%0A%0ACan%20you%20help%20design%20it%3F",
+      "cta_final": "https://wa.me/50765347412?text=Hi%20Pierre!%0A%0AReady%20to%20book!%0A%0ADate%3A%20%5Bwrite%20date%5D%0APeople%3A%20%5Bhow%20many%5D%0ATour%3A%20%5Bwhich%20one%5D%0A%0AConfirm%20availability%3F",
+      "review_whatsapp": "https://wa.me/50765347412?text=Hi%20Pierre!%20I%20want%20to%20leave%20my%20review%20about%20the%20tour%20with%20PMF%20Tours.%20Can%20you%20help%3F"
     }
   }
 }

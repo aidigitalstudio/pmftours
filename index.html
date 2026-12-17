@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="PMF Tours - Transporte privado y tours auténticos en Panamá.">
     <title>PMF Tours - Tu puerta a Panamá | Transporte y Tours Privados</title>
+    <link rel="canonical" href="https://pmftours.aidigitalstudio-pa.workers.dev/">
 
     <!-- Open Graph / WhatsApp -->
     <meta property="og:type" content="website">
@@ -102,9 +103,9 @@
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "PMF Tours",
-        "image": "https://pmftours.com/image/logo.png",
+        "image": "https://pmftours.aidigitalstudio-pa.workers.dev/image/og-image.png",
         "description": "Transporte privado y tours auténticos en Panamá con seguridad, puntualidad y experiencias auténticas.",
-        "url": "https://pmftours.com",
+        "url": "https://pmftours.aidigitalstudio-pa.workers.dev/",
         "telephone": "+507-6534-7412",
         "address": {
             "@type": "PostalAddress",
@@ -118,12 +119,7 @@
         "sameAs": [
             "https://instagram.com/pmftours",
             "https://wa.me/50765347412"
-        ],
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "50"
-        }
+        ]
     }
     </script>
 
@@ -137,8 +133,8 @@
         "provider": {
             "@type": "LocalBusiness",
             "name": "PMF Tours",
-            "url": "https://pmftours.com",
-            "image": "https://pmftours.com/image/logo.png",
+            "url": "https://pmftours.aidigitalstudio-pa.workers.dev/",
+            "image": "https://pmftours.aidigitalstudio-pa.workers.dev/image/og-image.png",
             "telephone": "+507-6534-7412",
             "address": {
                 "@type": "PostalAddress",
@@ -146,11 +142,6 @@
                 "addressLocality": "Panamá",
                 "postalCode": "0801",
                 "addressCountry": "PA"
-            },
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "50"
             }
         },
         "areaServed": "PA",
@@ -187,11 +178,11 @@
                     </div>
                 </div>
 
-                <a href="https://wa.me/50765347412?text=¡Hola!%20Estoy%20interesado%20en%20conocer%20más%20sobre%20los%20tours%20de%20PMF%20Tours.%20¿Me%20puedes%20ayudar?"
+                <a href="https://wa.me/50765347412?text=%C2%A1Hola!%20Estoy%20interesado%20en%20conocer%20m%C3%A1s%20sobre%20los%20tours%20de%20PMF%20Tours.%20%C2%BFMe%20puedes%20ayudar%3F"
                    class="btn-whatsapp-nav"
                    id="headerWhatsApp"
-                   data-lang-es="https://wa.me/50765347412?text=¡Hola!%20Estoy%20interesado%20en%20conocer%20más%20sobre%20los%20tours%20de%20PMF%20Tours.%20¿Me%20puedes%20ayudar?"
-                   data-lang-en="https://wa.me/50765347412?text=Hi!%20I'm%20interested%20in%20learning%20more%20about%20PMF%20Tours.%20Can%20you%20help%20me?"
+                   data-lang-es="https://wa.me/50765347412?text=%C2%A1Hola!%20Estoy%20interesado%20en%20conocer%20m%C3%A1s%20sobre%20los%20tours%20de%20PMF%20Tours.%20%C2%BFMe%20puedes%20ayudar%3F"
+                   data-lang-en="https://wa.me/50765347412?text=Hi!%20I%27m%20interested%20in%20learning%20more%20about%20PMF%20Tours.%20Can%20you%20help%20me%3F"
                    target="_blank"
                    rel="noopener noreferrer">
                     <i class="bx bxl-whatsapp"></i>
@@ -582,7 +573,7 @@
         </div>
 
         <div class="footer-copyright">
-            <p>© PMF Tours - Panamá <span id="current-year"></span> · Todos los derechos reservados</p>
+            <p>© PMF Tours - Panamá <span id="current-year"></span> · Todos los derechos reservados · <a href="#privacidad" id="openPrivacyModal" style="color: inherit; text-decoration: underline;">Aviso de Privacidad</a></p>
             <p>Desarrollado por A&amp;I Digital Studio</p>
         </div>
     </footer>
@@ -628,6 +619,11 @@
         <p class="modal-subtitle" data-translate="reviewFormSubtitle">Tu opinión es importante para nosotros</p>
 
         <form id="reviewForm">
+            <!-- Campo honeypot antispam (oculto para usuarios reales) -->
+            <div style="position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden;" aria-hidden="true">
+                <label for="reviewWebsite">Sitio web</label>
+                <input type="text" id="reviewWebsite" name="website" tabindex="-1" autocomplete="off">
+            </div>
             <div class="form-group">
                 <label data-translate="formName">Nombre</label>
                 <input type="text" id="reviewName" placeholder="Tu nombre" required maxlength="50">
@@ -665,6 +661,10 @@
                 <div class="char-count"><span id="charCount">0</span>/300</div>
             </div>
 
+            <p style="font-size: 12px; color: #666; margin: 8px 0 14px; line-height: 1.4;">
+                Al enviar tu reseña aceptas que tu nombre, país y comentario se muestren públicamente en este sitio. No recopilamos datos bancarios ni de pago aquí.
+            </p>
+
             <button type="submit" class="btn btn-primary btn-submit" id="submitReview">
                 <i class="bx bx-send"></i>
                 <span data-translate="formSubmit">Enviar reseña</span>
@@ -679,6 +679,53 @@
     </div>
     <div class="modal-overlay" id="modalOverlay"></div>
 </div>
+
+<!-- MODAL AVISO DE PRIVACIDAD -->
+<div class="review-modal" id="privacyModal" aria-hidden="true">
+    <div class="modal-content" style="max-width: 560px; text-align: left;">
+        <button class="modal-close" id="closePrivacyModal" type="button" aria-label="Cerrar aviso de privacidad">
+            <i class="bx bx-x"></i>
+        </button>
+        <h2>Aviso de Privacidad — PMF Tours</h2>
+        <p style="font-size: 14px; line-height: 1.6; color: #444; margin-top: 12px;">
+            En <strong>PMF Tours</strong> respetamos tu privacidad. Este sitio informativo no procesa pagos en línea ni solicita datos bancarios.
+        </p>
+        <ul style="font-size: 14px; line-height: 1.6; color: #444; padding-left: 18px; margin: 10px 0;">
+            <li><strong>Reservas por WhatsApp:</strong> los mensajes que envías al +507 6534-7412 se utilizan únicamente para cotizar y coordinar tu transporte o tour.</li>
+            <li><strong>Reseñas:</strong> si dejas un testimonio en el formulario, tu nombre, país, calificación y comentario se almacenan en Firebase Firestore para mostrarse en la sección de testimonios.</li>
+            <li><strong>Analítica:</strong> utilizamos Google Analytics 4 de forma agregada para medir visitas y mejorar el servicio.</li>
+        </ul>
+        <p style="font-size: 13px; color: #666; margin-top: 12px;">
+            Si deseas actualizar o eliminar una reseña publicada, escríbenos por WhatsApp al <a href="https://wa.me/50765347412" target="_blank" rel="noopener noreferrer">+507 6534-7412</a>.
+        </p>
+    </div>
+    <div class="modal-overlay" id="privacyOverlay"></div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var openPrivacy = document.getElementById('openPrivacyModal');
+        var privacyModal = document.getElementById('privacyModal');
+        var closePrivacy = document.getElementById('closePrivacyModal');
+        var privacyOverlay = document.getElementById('privacyOverlay');
+        if (!openPrivacy || !privacyModal) return;
+
+        function closeModal() {
+            privacyModal.classList.remove('active');
+            privacyModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        openPrivacy.addEventListener('click', function(e) {
+            e.preventDefault();
+            privacyModal.classList.add('active');
+            privacyModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        });
+        if (closePrivacy) closePrivacy.addEventListener('click', closeModal);
+        if (privacyOverlay) privacyOverlay.addEventListener('click', closeModal);
+    });
+</script>
 
 
     <!-- LOAD RECENT TESTIMONIALS FROM FIREBASE -->
