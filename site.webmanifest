@@ -8,7 +8,7 @@
   "icons": [
     {
       "src": "./image/favicon/favicon.png",
-      "sizes": "16x16",
+      "sizes": "90x90",
       "type": "image/png"
     },
     {
