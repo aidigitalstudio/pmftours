@@ -41,13 +41,18 @@
     </script>
     <!-- GA4 ID: G-JHZYTEX7LX | Propiedad: pmftours-testimonios | Flujo: pmftours-web -->
 
+    <!-- Preload LCP Hero Image -->
+    <link rel="preload" as="image" href="./image/Hero.png" fetchpriority="high">
+
     <!-- Preconnect para fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet"></noscript>
 
-    <!-- Boxicons -->
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Boxicons (no bloqueante) -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"></noscript>
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="./css/styles.css?v=2.2">
@@ -197,10 +202,11 @@
     </header>
 
     <!-- HERO -->
+    <main id="main-content">
     <section class="hero" id="inicio">
         <div class="hero-slider">
             <div class="hero-slide active">
-                <img src="./image/Hero.png" alt="Panamá Ciudad" width="1920" loading="eager">
+                <img src="./image/Hero.png" alt="Panamá Ciudad" width="1200" height="978" fetchpriority="high" decoding="async" loading="eager">
             </div>
             <div class="hero-slide">
                 <img src="./image/gallery/casco-viejo.png" alt="Casco Antiguo" width="1920" loading="lazy">
@@ -547,6 +553,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- FOOTER -->
     <footer class="footer">
