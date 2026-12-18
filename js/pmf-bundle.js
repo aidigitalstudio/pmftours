@@ -113,7 +113,21 @@
             formSubmit: "Send Review",
             reviewSuccess: "Thank you!",
             reviewSuccessDesc: "Your review will appear shortly",
-            noTestimonials: "Be the first to leave a review"
+            noTestimonials: "Be the first to leave a review",
+            footerCountry: "Panama",
+            footerRights: "All rights reserved",
+            privacyLink: "Privacy Notice",
+            footerDevelopedBy: "Developed by A&I Digital Studio",
+            reviewPrivacyNote: "By submitting your review, you agree that your name, country, and comment will be displayed publicly on this site. We do not collect banking or payment details here.",
+            privacyTitle: "Privacy Notice — PMF Tours",
+            privacyIntro: "At PMF Tours we respect your privacy. This informational website does not process online payments or request banking details.",
+            privacyItem1Title: "WhatsApp Bookings:",
+            privacyItem1Desc: "messages you send to +507 6534-7412 are used solely to quote and coordinate your transport or tour.",
+            privacyItem2Title: "Reviews:",
+            privacyItem2Desc: "if you submit a testimonial in the form, your name, country, rating, and comment are stored in Firebase Firestore to be displayed in the testimonials section.",
+            privacyItem3Title: "Analytics:",
+            privacyItem3Desc: "we use Google Analytics 4 in aggregated form to measure visits and improve our service.",
+            privacyContactPrefix: "If you wish to update or remove a published review, message us on WhatsApp at"
         },
 
         es: {
@@ -218,7 +232,21 @@
             formSubmit: "Enviar reseña",
             reviewSuccess: "¡Gracias!",
             reviewSuccessDesc: "Tu reseña aparecerá en breve",
-            noTestimonials: "Sé el primero en dejar tu reseña"
+            noTestimonials: "Sé el primero en dejar tu reseña",
+            footerCountry: "Panamá",
+            footerRights: "Todos los derechos reservados",
+            privacyLink: "Aviso de Privacidad",
+            footerDevelopedBy: "Desarrollado por A&I Digital Studio",
+            reviewPrivacyNote: "Al enviar tu reseña aceptas que tu nombre, país y comentario se muestren públicamente en este sitio. No recopilamos datos bancarios ni de pago aquí.",
+            privacyTitle: "Aviso de Privacidad — PMF Tours",
+            privacyIntro: "En PMF Tours respetamos tu privacidad. Este sitio informativo no procesa pagos en línea ni solicita datos bancarios.",
+            privacyItem1Title: "Reservas por WhatsApp:",
+            privacyItem1Desc: "los mensajes que envías al +507 6534-7412 se utilizan únicamente para cotizar y coordinar tu transporte o tour.",
+            privacyItem2Title: "Reseñas:",
+            privacyItem2Desc: "si dejas un testimonio en el formulario, tu nombre, país, calificación y comentario se almacenan en Firebase Firestore para mostrarse en la sección de testimonios.",
+            privacyItem3Title: "Analítica:",
+            privacyItem3Desc: "utilizamos Google Analytics 4 de forma agregada para medir visitas y mejorar el servicio.",
+            privacyContactPrefix: "Si deseas actualizar o eliminar una reseña publicada, escríbenos por WhatsApp al"
         }
     };
 
