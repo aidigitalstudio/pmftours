@@ -174,6 +174,9 @@ document.addEventListener('DOMContentLoaded', () => {
   modalOverlay.addEventListener('click', (e) => {
     if (e.target === modalOverlay) closeModal();
   });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && reviewModal.classList.contains('active')) closeModal();
+  });
 
   // ✅ Estrellas
   document.querySelectorAll('.star').forEach(star => {
